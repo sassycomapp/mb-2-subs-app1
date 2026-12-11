@@ -1,6 +1,6 @@
 allow_embedding: false
-name: mb-2-subs-app-1
-package_name: mb_2_subs_app_1
+name: mb-2-subs-app1
+package_name: mb_2_subs_app1
 runtime_options:
   client_version: '3'
   server_spec: {base: python314}
