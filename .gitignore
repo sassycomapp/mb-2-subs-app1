@@ -7,3 +7,5 @@ __pycache__
 agents.md
 opencode.json
 graphify-out/
+.env
+.pytest_cache/
